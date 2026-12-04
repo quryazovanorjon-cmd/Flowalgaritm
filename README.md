@@ -1,0 +1,2 @@
+# Flowalgaritm
+Uyga vazifa 
